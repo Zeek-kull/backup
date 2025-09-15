@@ -52,9 +52,6 @@ if (mysqli_num_rows($result) > 0) {
                         <?php if ($isOutOfStock): ?>
                             <div class="out-of-stock-badge">OUT OF STOCK</div>
                         <?php endif; ?>
-                        <div class="icon">
-                           <i class="icon_heart_alt"></i>
-                        </div>
                          <ul>
                             <li style="width:75%;"><a href="product.php?id=<?php echo $row['p_id']; ?>" class="product-link">+ Quick View</a></li>
                         </ul>
@@ -70,8 +67,6 @@ if (mysqli_num_rows($result) > 0) {
                         <div>
                             <?php if ($isOutOfStock): ?>
                                 <button type="button" class="site-btn login-btn w-100" disabled style="background-color: #ccc; cursor: not-allowed;">Out of Stock</button>
-                            <?php elseif (!isset($_SESSION['auth']) || $_SESSION['auth'] != 1): ?>
-                                <a href="login.php" class="site-btn login-btn w-100">Login to Add to Cart</a>
                             <?php endif; ?>
                         </div>
                         <input type="hidden" name="product_id" value="<?php echo $row['p_id']; ?>">
