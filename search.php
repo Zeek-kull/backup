@@ -103,9 +103,6 @@ if (isset($_POST['add_to_cart'])) {
                                             }
                                             ?>
                                             <img src="<?php echo htmlspecialchars($search_img); ?>" alt="">
-                                            <div class="icon">
-                                               <i class="icon_heart_alt"></i>
-                                            </div>
                                              <ul>
 
                                                 <li style="width:75%;"><a href="product.php?id=<?php echo $row['p_id']; ?>" class="product-link">+ Quick View</a></li>
